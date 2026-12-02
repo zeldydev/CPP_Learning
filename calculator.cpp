@@ -18,6 +18,7 @@ int main(){
         std::cout<<num1 - num2;
         break;
         case '/':
+        if(num2 == 0 || num2 < 0){}
         std::cout<<num1 / num2;
         break;
         default:
